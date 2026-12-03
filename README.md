@@ -17,6 +17,7 @@ Each lab/activity is stored in its own directory with a dedicated `README.md`.
 | [`Navigate the IOS/`](./Navigate%20the%20IOS/) | Cisco IOS navigation lab |
 | [`Observe Traffic Flow in a Routed Network/`](./Observe%20Traffic%20Flow%20in%20a%20Routed%20Network/) | Routed network traffic flow lab |
 | [`Observe Web Requests/`](./Observe%20Web%20Requests/) | Web request observation lab |
+| [`SmallCiscoNetwork/`](./SmallCiscoNetwork/) | Small Cisco network labs (`.pka` + `.pksz` activities) |
 | [`TCP and UDP Communications/`](./TCP%20and%20UDP%20Communications/) | TCP/UDP communications lab |
 | [`The Client Interaction/`](./The%20Client%20Interaction/) | Client interaction lab |
 | [`Use Cisco IOS Show Commands/`](./Use%20Cisco%20IOS%20Show%20Commands/) | Cisco IOS show commands lab |
